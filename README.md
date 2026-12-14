@@ -41,8 +41,9 @@ The contact form opens the visitor's email application with a draft; it does not
 The repository includes `.github/workflows/pages.yml`, which deploys the static files whenever a commit is pushed to `main`.
 
 1. Open the repository on GitHub and go to **Settings → Pages**.
-2. Under **Build and deployment**, choose **GitHub Actions** as the source if it is not already selected.
-3. Open the **Actions** tab and wait for “Deploy static site to GitHub Pages” to finish.
-4. GitHub will show the live URL in **Settings → Pages**. For this repository it is `https://ertu4537.github.io/bob-arg/`.
+2. Under **Build and deployment**, choose **GitHub Actions** as the source. GitHub requires a repository owner to enable Pages the first time.
+3. Open the **Actions** tab, select “Deploy static site to GitHub Pages,” and choose **Run workflow** on `main` (or re-run the latest failed run).
+4. Wait for the deployment to finish.
+5. GitHub will show the live URL in **Settings → Pages**. For this repository it is `https://ertu4537.github.io/bob-arg/`.
 
 No Node.js install or local build is needed. The site uses `fetch()` for the JSON catalogs, so preview it through GitHub Pages or a local web server rather than opening an HTML file directly with `file://`.
