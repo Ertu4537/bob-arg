@@ -1,0 +1,34 @@
+[
+  {
+    "id": "ARC-001",
+    "date": "Undated",
+    "title": "The room tone",
+    "summary": "A short note attached to an unlabeled audio cassette. The tape itself is not in the public collection.",
+    "tags": ["audio", "unverified"],
+    "classification": "FIELD NOTE"
+  },
+  {
+    "id": "ARC-004",
+    "date": "1998-11-06",
+    "title": "Station log, west desk",
+    "summary": "Two lines have been removed from the carbon copy. The remaining entry references a broadcast no other log records.",
+    "tags": ["logbook", "broadcast"],
+    "classification": "TRANSCRIPTION"
+  },
+  {
+    "id": "ARC-007",
+    "date": "2003-04-19",
+    "title": "Return envelope",
+    "summary": "Postmarked but never addressed. The flap is marked with a small pencil symbol.",
+    "tags": ["correspondence", "paper"],
+    "classification": "OBJECT RECORD"
+  },
+  {
+    "id": "ARC-012",
+    "date": "2007-08-22",
+    "title": "Frequency card",
+    "summary": "A card listing three frequencies. Only one appears in the station's surviving equipment notes.",
+    "tags": ["signal", "reference"],
+    "classification": "REFERENCE"
+  }
+]

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Restricted story page for the BOB ARG.">
+  <title>Restricted record — BOB</title>
+  <link rel="icon" href="./assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body data-page="restricted">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="site-header"></div>
+  <main id="main" class="page-shell">
+    <header class="page-heading">
+      <p class="eyebrow">RESTRICTED RECORD / 07</p>
+      <h1>Restricted access</h1>
+      <p class="lede">A story gate for puzzle play. This is not real authentication.</p>
+    </header>
+    <section id="gate-panel" class="panel gate-panel">
+      <form id="gate-form">
+        <label for="gate-password">Enter the phrase from the archive</label>
+        <div class="gate-row">
+          <input id="gate-password" type="password" autocomplete="off" required>
+          <button class="button" type="submit">Check record</button>
+        </div>
+        <p id="gate-feedback" class="form-feedback" aria-live="polite"></p>
+      </form>
+    </section>
+    <article id="restricted-content" class="panel prose" tabindex="-1" hidden>
+      <p class="eyebrow">COPY 2 / TRANSCRIPTION</p>
+      <h2>It was already open.</h2>
+      <p>The envelope was sealed when it arrived. The folder inside was not.</p>
+      <p>Someone had underlined a single instruction: <code>return to the index</code>.</p>
+      <a class="text-link" href="./archive.html">Return to the index <span aria-hidden="true">→</span></a>
+    </article>
+  </main>
+  <div id="site-footer"></div>
+  <script src="./js/config.js"></script>
+  <script src="./js/navigation.js"></script>
+  <script src="./js/site.js"></script>
+  <script src="./js/easter-eggs.js"></script>
+</body>
+</html>

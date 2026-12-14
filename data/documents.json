@@ -1,0 +1,29 @@
+[
+  {
+    "id": "DOC-014",
+    "title": "Memorandum: duplicate transmissions",
+    "date": "1998-11-08",
+    "description": "Internal memo describing a transmission logged twice, although the second operator was not on shift.",
+    "type": "MEMORANDUM",
+    "image": "",
+    "alt": ""
+  },
+  {
+    "id": "DOC-021",
+    "title": "Letter with no return address",
+    "date": "2003-04-21",
+    "description": "A transcription of a short letter found folded inside a returned envelope.",
+    "type": "CORRESPONDENCE",
+    "image": "",
+    "alt": ""
+  },
+  {
+    "id": "DOC-033",
+    "title": "Inventory discrepancy",
+    "date": "2007-08-23",
+    "description": "A typed inventory lists one item that does not appear in the surviving room photographs.",
+    "type": "INVENTORY",
+    "image": "",
+    "alt": ""
+  }
+]

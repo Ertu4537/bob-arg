@@ -1,0 +1,29 @@
+[
+  {
+    "id": "MED-002",
+    "title": "Room tone / copy A",
+    "date": "Undated",
+    "description": "A low, steady hum captured before the spoken portion of the tape begins.",
+    "type": "audio",
+    "file": "",
+    "poster": ""
+  },
+  {
+    "id": "MED-009",
+    "title": "North corridor / still 3",
+    "date": "1998-11-06",
+    "description": "A scanned print with a pencil notation on the reverse. No location has been verified.",
+    "type": "image",
+    "file": "",
+    "poster": ""
+  },
+  {
+    "id": "MED-011",
+    "title": "Station log / silent transfer",
+    "date": "2003-04-19",
+    "description": "A short video transfer with no audio track. The original source format is unknown.",
+    "type": "video",
+    "file": "",
+    "poster": ""
+  }
+]

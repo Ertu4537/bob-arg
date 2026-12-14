@@ -1,0 +1,78 @@
+:root {
+  color-scheme: dark;
+  --accent: #9b493f;
+  --background: #111211;
+  --surface: #181a18;
+  --surface-raised: #202220;
+  --text: #deded7;
+  --muted: #92958d;
+  --border: #343733;
+  --mono-font: "Courier New", Courier, monospace;
+  --body-font: Arial, Helvetica, sans-serif;
+  --motion: 1;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--background);
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: var(--text);
+  background-color: var(--background);
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+  font-family: var(--body-font);
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+::selection {
+  color: var(--text);
+  background: color-mix(in srgb, var(--accent) 70%, transparent);
+}
+
+a {
+  color: inherit;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+code,
+kbd,
+.eyebrow,
+.record-meta,
+.small-label,
+.tag-list,
+.terminal-window {
+  font-family: var(--mono-font);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "name": "status",
+    "response": "PUBLIC ACCESS / CONNECTION LOCAL / INDEX PARTIAL"
+  },
+  {
+    "name": "index",
+    "response": "4 archive entries indexed. 3 document records retained. 1 source remains unverified."
+  },
+  {
+    "name": "signal",
+    "response": "No active transmission detected. Last logged carrier: 04:17."
+  },
+  {
+    "name": "listen",
+    "response": "The room tone is longer on the second copy."
+  },
+  {
+    "name": "remember",
+    "response": "A copy can outlive the reason it was made.",
+    "action": "reveal"
+  }
+]

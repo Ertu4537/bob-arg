@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Public terminal access for the BOB archive.">
+  <title>Terminal — BOB</title>
+  <link rel="icon" href="./assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body data-page="terminal">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="site-header"></div>
+  <main id="main" class="page-shell">
+    <header class="page-heading">
+      <p class="eyebrow">PUBLIC ACCESS / 05</p>
+      <h1>Terminal</h1>
+      <p class="lede">A local interface to the public index. Type <code>help</code> to see available commands.</p>
+    </header>
+    <section class="terminal-window" aria-label="Interactive terminal">
+      <div class="terminal-topline"><span>BOB-TERM / READ ONLY</span><span aria-hidden="true">● ● ●</span></div>
+      <div id="terminal-output" class="terminal-output" role="log" aria-live="polite" aria-relevant="additions text">
+        <p>Connection established. This session is not monitored.</p>
+        <p>Type <code>help</code> for a list of commands.</p>
+      </div>
+      <form id="terminal-form" class="terminal-prompt">
+        <label for="terminal-input"><span aria-hidden="true">guest@bob:~$</span><span class="visually-hidden">Enter a command</span></label>
+        <input id="terminal-input" name="command" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Terminal command">
+        <button class="visually-hidden" type="submit">Run command</button>
+      </form>
+    </section>
+    <p class="small-note">Commands are fictional and run in your browser only. Nothing is sent to a server.</p>
+  </main>
+  <div id="site-footer"></div>
+  <script src="./js/config.js"></script>
+  <script src="./js/navigation.js"></script>
+  <script src="./js/site.js"></script>
+  <script src="./js/terminal.js"></script>
+  <script src="./js/easter-eggs.js"></script>
+</body>
+</html>
